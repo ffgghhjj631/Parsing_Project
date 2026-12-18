@@ -62,7 +62,6 @@ python3 -m src.main
 ## Что получится в итоге
 data/processed/dataset.jsonl — файл, где каждая строка:
 
-json
 `{"source": "skr", "title": "Журнал №1 ...", "url": "https://...", "text": "..."}`
 Поля:
 source — источник (skr, cyberleninka, elibrary),
