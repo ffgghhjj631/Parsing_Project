@@ -6,14 +6,14 @@
 - **eLibrary** — поиск и скачивание PDF через Selenium (требуется ручная авторизация).
 - **Академия СК РФ** — PDF-номера журналов «Расследование преступлений» и «Вестник Московской академии СК России».
 
-## Что нужно для запуска
-
-- Python 3.10+
-- Google Chrome (для Selenium)
-- Установленные зависимости:
-
+## Запуск
 ```bash
-pip install -r requirements.txt ```
+pip install -r requirements.txt
+python3 -m src.main
+```
+
+## Результат
+`data/processed/dataset.jsonl` — фрагменты с разметкой (`situation`, `scenario`, `solution`).
 
 Появится главное меню:
 ========================================
